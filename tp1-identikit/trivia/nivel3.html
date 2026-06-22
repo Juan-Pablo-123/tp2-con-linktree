@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia - Nivel 3</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="../rust.logo.png">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Michroma&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        body { background-color: gray; margin: 0; padding: 0; text-align: center;}
+        .contenedor-trivia { background-color: white; width: 90%; max-width: 900px; margin: 40px auto; padding: 40px; border-radius: 8px; }
+        .titulo-trivia { color: #023e7d; font-family: "Michroma", sans-serif; margin-bottom: 20px; }
+        .contexto-trivia { font-family: "Roboto", sans-serif; font-size: 18px; color: #444; line-height: 1.6; margin-bottom: 30px; border-bottom: 2px solid #eee; padding-bottom: 20px; }
+        .pregunta-img-contenedor { margin-bottom: 30px; text-align: center; }
+        .pregunta-img { width: 100%; max-width: 600px; height: 300px; object-fit: cover; border-radius: 8px; border: 2px solid #023e7d; }
+        .opcion-caja { display: inline-block; width: 45%; margin: 10px; vertical-align: top; }
+        .opcion-img { width: 100%; max-width: 400px; border-radius: 8px; transition: transform 0.3s ease; }
+        .opcion-img:hover { transform: scale(1.05); cursor: pointer; }
+        .opcion-texto { font-family: "Roboto", sans-serif; color: #333; margin-top: 15px; font-size: 18px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    
+    <ul class="nav">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../about.html">Acerca de mí</a></li>
+        <li><a href="../tabla.html">Tabla</a></li>
+        <li><a href="../lista.html">Lista</a></li>
+        <li><a href="../playlist/playlist.html">Playlist</a></li>
+        <li><a href="trivia.html">Trivia</a></li>
+    </ul>
+
+    <div class="contenedor-trivia">
+        <h1 class="titulo-trivia">El Safety Car del Campeonato</h1>
+
+        <p class="contexto-trivia">
+            ¡Última carrera del año! Faltan 5 vueltas y sale el Safety Car a pista. Max va segundo, atrás de Hamilton que lidera con neumáticos duros muy desgastados. 
+            Mercedes decide dejar a Lewis en pista. Queda una sola vuelta de carrera cuando el auto de seguridad se retire. ¡Se está preparando la útlima batalla!
+            <br><br>
+            <strong>¿Cuál es tu decisión final desde boxes?</strong>
+        </p>
+
+        <div class="pregunta-img-contenedor">
+            <img class="pregunta-img" src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/fom-website/2024/Miscellaneous/GP2419_191151_V6A2453.webp" alt="Safety Car en pista">
+        </div>
+
+        <div class="opcion-caja">
+            <a href="incorrecto3.html"> 
+                <img class="opcion-img" src="https://www.arabnews.com/sites/default/files/styles/n_670_395/public/main-image/2021/04/01/2553616-174123544.jpg?itok=fTu5zFcR" alt="Quedarse en pista"> 
+            </a>
+            <p class="opcion-texto">Quedarse en pista: Mantener posición</p>
+        </div>
+        
+        <div class="opcion-caja">
+            <a href="ganaste.html"> 
+                <img class="opcion-img" src="f1-rojas.png" alt="Entrar a boxes"> 
+            </a>
+            <p class="opcion-texto">Entrar a boxes: Poner neumáticos blandos nuevos</p>
+        </div>
+
+        
+    </div>
+
+</body>
+</html>

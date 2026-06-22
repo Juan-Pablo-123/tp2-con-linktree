@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#principal {
+    background-color: #023e7d;
+}
+
+.foto-tabla {
+    width: 100px; 
+    border-radius: 5px; 
+    object-fit: cover;
+}
+
+h1{
+    font-family: "Michroma", sans-serif;
+}
+
+h2{
+    font-family: "Michroma", sans-serif;
+}
+
+p{
+    font-family: "Roboto", sans-serif;
+}
+
+#records{
+    font-family: "Michroma",sans-serif;
+}
+
+table{
+    background-image: url(max.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    border-collapse: collapse;
+    width: 800px;
+    text-align: center;
+    border: 1px solid black;
+    font-family: "Roboto", sans-serif;
+    font-weight: normal;
+}
+
+td,tr{
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background-color: rgba(0, 0, 0, 0.36);
+    padding:15px;
+}
+
+th{
+    font-size: 28px;
+}
+
+.nav {
+    background-color: #023e7d; 
+    text-align: center;
+    padding: 15px 0; 
+    list-style: none; 
+}
+
+.nav li {
+    display: inline-block; 
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.nav a {
+    font-family: "Michroma", sans-serif; 
+    color: #ffffff; 
+    text-decoration: none; 
+    padding: 10px 20px;
+    font-size: 13px;
+    
+}
+
+.nav a:hover {
+    background-color: #ffffff; 
+    color: #023e7d; 
+    border: 1px solid #ffffff; 
+}
+div{
+    font-family: "Roboto",sans-serif;
+}

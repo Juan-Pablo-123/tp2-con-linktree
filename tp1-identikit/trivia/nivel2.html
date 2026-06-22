@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia - Nivel 2</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="../rust.logo.png">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Michroma&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        
+        body { background-color: gray; margin: 0; padding: 0; text-align: center;}
+
+        .contenedor-trivia {
+            background-color: white;
+            width: 90%;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px;
+            border-radius: 8px;
+        }
+
+        .titulo-trivia {
+            color: #023e7d;
+            font-family: "Michroma", sans-serif;
+            margin-bottom: 20px; 
+        }
+
+        .contexto-trivia {
+            font-family: "Roboto", sans-serif;
+            font-size: 18px;
+            color: #444; 
+            line-height: 1.6; 
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        .pregunta-img-contenedor {
+            margin-bottom: 30px; 
+            text-align: center;
+        }
+
+        .pregunta-img {
+            width: 100%;
+            max-width: 600px; 
+            height: 300px; 
+            object-fit: cover; 
+            border-radius: 8px;
+            border: 2px solid #023e7d; 
+        }
+
+        .opcion-caja {
+            display: inline-block;
+            width: 45%;
+            margin: 10px;
+            vertical-align: top;
+        }
+
+        .opcion-img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 8px;
+            transition: transform 0.3s ease; 
+        }
+
+        .opcion-img:hover {
+            transform: scale(1.05);
+            cursor: pointer;
+        }
+
+        .opcion-texto {
+            font-family: "Roboto", sans-serif;
+            color: #333;
+            margin-top: 15px;
+            font-size: 18px;
+            font-weight: bold; 
+        }
+    </style>
+</head>
+<body>
+    
+    <ul class="nav">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../about.html">Acerca de mí</a></li>
+        <li><a href="../tabla.html">Tabla</a></li>
+        <li><a href="../lista.html">Lista</a></li>
+        <li><a href="../playlist/playlist.html">Playlist</a></li>
+        <li><a href="trivia.html">Trivia</a></li>
+    </ul>
+
+    <div class="contenedor-trivia">
+        <h1 class="titulo-trivia">Peleando por la victoria!</h1>
+
+        <p class="contexto-trivia">
+            Max está peleando la punta en un circuito callejero rapidísimo. Hamilton está pegado atrás y se acercan a la zona de DRS. 
+            Si Max la cruza primero, Hamilton va a tener el DRS a favor en la recta principal y Max se quedaría en segundo lugar. 
+            <br>
+            <br>
+            <strong>¿Qué tiene que hacer Max para defender la posición?</strong>
+        </p>
+
+        <div class="pregunta-img-contenedor">
+            <img class="pregunta-img" src="https://cdn-9.motorsport.com/images/amp/YN7wqoa6/s1000/max-verstappen-red-bull-racing.webp" alt="Contexto de la pregunta">
+        </div>
+
+        <div class="opcion-caja">
+            <a href="nivel3.html"> 
+                <img class="opcion-img" src="https://idsb.tmgrup.com.tr/ly/uploads/images/2021/12/10/166169.jpg" alt="Frenar"> 
+            </a>
+            <p class="opcion-texto">Frenar bruscamente justo antes de la línea</p>
+        </div>
+
+        <div class="opcion-caja">
+            <a href="incorrecto2.html"> 
+                <img class="opcion-img" src="https://images.daznservices.com/di/library/DAZN_News/b8/35/2022-09-04-verstappen-hamilton-f1-formula-1_kjpa88xxr3pw10401o7t2jbk0.jpg?t=231316067" alt="Acelerar"> 
+            </a>
+            <p class="opcion-texto">Acelerar a fondo para intentar escapar</p>
+        </div>
+    </div>
+
+</body>
+</html>

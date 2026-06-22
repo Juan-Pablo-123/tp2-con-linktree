@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdoptARG | Ayudar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="Logo-Adoptarg.png">
+    <style>
+        
+        .btn-fijo {
+            background: #f8fafc; border: 2px solid #74ACDF; color: #74ACDF;
+            padding: 10px 20px; border-radius: 4px; font-weight: bold; cursor: pointer; transition: 0.3s;
+        }
+        .btn-fijo:hover { background: #74ACDF; color: white; }
+        .btn-calcular {
+            background: #1e293b; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; transition: 0.3s;
+        }
+        .btn-calcular:hover { background: #334155; }
+        .btn-accion-donar {
+            background: #F6B40E; color: #111; font-family: 'Oswald', sans-serif; font-size: 20px;
+            border: none; padding: 15px 30px; width: 100%; cursor: pointer; border-radius: 4px; transition: 0.3s; font-weight:bold;
+        }
+        .btn-accion-donar:hover { background: #e5a400; }
+    </style>
+</head>
+<body>
+
+    <header class="header-principal">
+        <div class="logo-container">
+            <a href="index.html" class="logo-link">
+                <img src="Logo-Adoptarg.png" alt="Logo AdoptARG" class="logo-img">
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="que-hacemos.html">¿QUÉ HACEMOS?</a></li>
+                <li><a href="concientización.html">SOBRE NOSOTROS</a></li> 
+                <li><a href="contacto.html">CONTACTO</a></li>
+                <li><a href="ayudar.html" class="activo btn-donar">AYUDAR</a></li>
+            </ul>
+        </nav>
+        <button id="btn-traducir" style="background: none; border: 2px solid #74ACDF; color: #74ACDF; padding: 5px 10px; cursor: pointer; font-family: 'Oswald', sans-serif; margin-right: 15px;">EN / ES</button>
+    </header>
+
+    <main>
+        <div class="header-interno" style="background-color: #F6B40E;">
+            <h1 id="main-titulo" style="color: #111;">¿Cómo colaborar?</h1>
+            <p id="main-desc" style="color: #222;">Tu aporte nos permite mantener la red online, financiar insumos médicos y trasladar animales hacia sus nuevos hogares.</p>
+        </div>
+
+        <section style="padding: 60px 5%; background-color: #ffffff; display: flex; justify-content: center; align-items: center;">
+            
+            <div id="contenedor-calculadora" style="background: #f8fafc; padding: 40px; border-radius: 8px; width: 100%; max-width: 700px; text-align: center; border-top: 5px solid #F6B40E; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <h2 id="calc-titulo" style="font-family: 'Oswald', sans-serif; color: #1e293b; margin-bottom: 10px; font-size: 32px;">Calculadora de Impacto</h2>
+                <p id="calc-desc" style="font-family: 'Roboto', sans-serif; color: #64748b; margin-bottom: 30px;">Descubrí en qué se transforma tu donación hoy mismo.</p>
+                
+                <div style="display: flex; gap: 15px; justify-content: center; margin-bottom: 25px; flex-wrap: wrap;">
+                    <button class="btn-fijo" value="5000">$5.000</button>
+                    <button class="btn-fijo" value="10000">$10.000</button>
+                    <button class="btn-fijo" value="20000">$20.000</button>
+                </div>
+                
+                <div style="display: flex; gap: 10px; justify-content: center; margin-bottom: 25px;">
+                    <input type="number" id="montoDonacion" placeholder="Otro monto ($)" style="padding: 12px; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 16px; width: 60%;">
+                    <button id="calcularImpacto" class="btn-calcular">Calcular</button>
+                </div>
+                
+                <p id="resultadoImpacto" style="font-size: 18px; color: #2a9d8f; font-weight: bold; min-height: 25px; margin-bottom: 25px;"></p>
+                
+                <button id="hacerDonacion" class="btn-accion-donar">¡QUIERO DONAR!</button>
+            </div>
+
+        </section>
+
+        <section style="background-color: #eaeaea; padding: 50px 5%;">
+            <h2 id="otras-formas-titulo" style="text-align: center; font-family: 'Oswald', sans-serif; color: #444; margin-bottom: 40px; font-size: 28px;">OTRAS FORMAS DE AYUDAR</h2>
+            
+            <div class="noticias-grid" style="justify-content: center; max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                
+                <article class="noticia-card" style="background-image: url('https://media.sitioandino.com.ar/p/084766225daac55721d03135d6e0703f/adjuntos/335/imagenes/000/696/0000696802/790x0/smart/perro-y-gato-comiendopng.png'); height: 220px;">
+                    <div class="overlay-texto">
+                        <h3>Sponsor Mensual</h3>
+                        <p class="desc-card" style="color: #cbd5e1; font-size: 13px; margin-top: 5px; margin-bottom: 15px;">Sumate con un débito automático mensual para apadrinar alimentos de un refugio.</p>
+                        <a href="#" class="btn-hero" style="background-color: #F6B40E; color: #111; padding: 5px 15px; font-size: 14px; text-decoration:none;">SUSCRIBIRME</a>
+                    </div>
+                </article>
+
+                <article class="noticia-card" style="background-image: url('https://maderayconstruccion.com.ar/myc/wp-content/uploads/2022/07/casas-de-perros-en-madera-madera-y-construccion-1.jpg'); height: 220px;">
+                    <div class="overlay-texto">
+                        <h3>Ser Hogar de Tránsito</h3>
+                        <p class="desc-card" style="color: #cbd5e1; font-size: 13px; margin-top: 5px; margin-bottom: 15px;">Si no podés adoptar permanentemente, dale un techo transitorio a un animal en recuperación.</p>
+                        <a href="contacto.html" class="btn-hero" style="background-color: #74ACDF; color: white; padding: 5px 15px; font-size: 14px; text-decoration:none;">POSTULARME</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-oscuro">
+        <div class="footer-contenido">
+            <div class="footer-columna info-marca">
+                <a href="index.html" class="logo-footer-link">
+                    <img src="Logo-Adoptarg.png" alt="Logo AdoptARG Blanco" class="logo-footer-img">
+                </a>
+                <p class="desc-footer">Red Nacional de Adopción y Concientización Animal. Conectando refugios para salvar vidas de forma transparente.</p>
+            </div>
+            <div class="footer-columna">
+                <h3>Institucional</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+                    <li><a href="concientización.html">Sobre Nosotros</a></li>
+                </ul>
+            </div>
+            <div class="footer-columna">
+                <h3>Participar</h3>
+                <ul>
+                    <li><a href="ayudar.html">Cómo Colaborar</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-columna">
+                <h3>Cátedra</h3>
+                <p class="texto-catedra">Diseño y Desarrollo Web</p>
+                <p class="texto-catedra">UADE - 2026</p>
+            </div>
+        </div>
+        <div class="footer-derechos">
+            <p>&copy; 2026 AdoptARG. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdoptARG | Contacto</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="Logo-Adoptarg.png">
+    <style>
+
+        .contenedor-contacto {
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 30px;
+            background: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .form-grupo {
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+        .form-grupo label {
+            font-family: 'Oswald', sans-serif;
+            margin-bottom: 8px;
+            color: #444;
+        }
+        .form-grupo input, .form-grupo textarea {
+            padding: 10px;
+            border: 1px solid #ccc;
+            font-family: 'Roboto', sans-serif;
+            font-size: 16px;
+        }
+        .form-grupo textarea { height: 120px; resize: vertical; }
+    </style>
+</head>
+<body>
+
+    <header class="header-principal">
+        <div class="logo-container">
+            <a href="index.html" class="logo-link">
+                <img src="Logo-Adoptarg.png" alt="Logo AdoptARG" class="logo-img">
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="que-hacemos.html">¿QUÉ HACEMOS?</a></li>
+                <li><a href="concientización.html">SOBRE NOSOTROS</a></li> 
+                <li><a href="contacto.html">CONTACTO</a></li>
+                <li><a href="ayudar.html" class="btn-donar">AYUDAR</a></li>
+            </ul>
+        </nav>
+        <button id="btn-traducir" style="background: none; border: 2px solid #74ACDF; color: #74ACDF; padding: 5px 10px; cursor: pointer; font-family: 'Oswald', sans-serif; margin-right: 15px;">EN / ES</button>
+    </header>
+
+    <main>
+        <div class="header-interno">
+            <h1>Ponete en Contacto</h1>
+            <p>¿Tenés dudas sobre cómo registrar tu refugio, querés sumarte como voluntario o necesitás asesoramiento?</p>
+        </div>
+
+        <section class="contenedor-contacto">
+            <form action="#" method="POST" id="formulario-contacto">
+                <div class="form-grupo">
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+                </div>
+                <div class="form-grupo">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="tuemail@correo.com">
+                </div>
+                <div class="form-grupo">
+                    <label for="mensaje">Consulta o Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" placeholder="Escribí acá tu mensaje..."></textarea>
+                </div>
+                <button type="submit" class="btn-hero" style="border:none; cursor:pointer; width:100%;">ENVIAR MENSAJE</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer-oscuro">
+        <div class="footer-contenido">
+            
+            <div class="footer-columna info-marca">
+            <a href="index.html" class="logo-footer-link">
+                <img src="Logo-Adoptarg.png" alt="Logo AdoptARG Blanco" class="logo-footer-img">
+            </a>
+            <p class="desc-footer">Red Nacional de Adopción y Concientización Animal. Conectando refugios para salvar vidas de forma transparente.</p>
+        </div>
+
+            <div class="footer-columna">
+                <h3>Institucional</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+                    <li><a href="concientización.html">Sobre Nosotros</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-columna">
+                <h3>Participar</h3>
+                <ul>
+                    <li><a href="ayudar.html">Cómo Colaborar</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-columna">
+                <h3>Cátedra</h3>
+                <p class="texto-catedra">Diseño y Desarrollo Web</p>
+                <p class="texto-catedra">UADE - 2026</p>
+            </div>
+
+        </div>
+        
+        <div class="footer-derechos">
+            <p>&copy; 2026 AdoptARG. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

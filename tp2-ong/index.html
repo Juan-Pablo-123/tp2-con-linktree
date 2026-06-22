@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdoptARG | Red Nacional</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="Logo-Adoptarg.png">
+</head>
+<body>
+
+    <header class="header-principal">
+        <div class="logo-container">
+            <a href="index.html" class="logo-link">
+                <img src="Logo-Adoptarg.png" alt="Logo AdoptARG" class="logo-img">
+            </a>
+        </div>
+        
+        <nav> 
+            <ul>
+                <li><a href="que-hacemos.html">¿QUÉ HACEMOS?</a></li>
+                <li><a href="concientización.html">SOBRE NOSOTROS</a></li>
+                <li><a href="contacto.html">CONTACTO</a></li>
+                <li><a href="ayudar.html" class="btn-donar">AYUDAR</a></li>
+            </ul>
+        </nav>
+        <button id="btn-traducir" style="background: none; border: 2px solid #74ACDF; color: #74ACDF; padding: 5px 10px; cursor: pointer; font-family: 'Oswald', sans-serif; margin-right: 15px;">EN / ES</button>
+    </header>
+    
+    <main>
+        <section class="hero-institucional-carrusel">
+            <div class="carrusel-slides">
+                
+                <div class="slide activo">
+                    <picture>
+                        <source media="(max-width: 768px)" srcset="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=800&auto=format&fit=crop">
+                        <img src="https://images.squarespace-cdn.com/content/v1/57a2aeb1ff7c509ef76566c9/1580174975544-U5MTHMIVJKK6G8XBALLQ/laula-co-pdKPFBysSfA-unsplash.jpg" alt="Adopción Responsable Perro">
+                    </picture>
+                </div>
+
+                <div class="slide">
+                    <picture>
+                        <source media="(max-width: 768px)" srcset="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=800&q=80">
+                        <img src="https://purina.com.pe/sites/default/files/2022-10/Que_debes_saber_antes_de_adoptar_un_gatito.jpg" alt="Adopción Responsable Gato">
+                    </picture>
+                </div>
+
+                <div class="slide">
+                    <picture>
+                        <source media="(max-width: 768px)" srcset="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=800&q=80">
+                        <img src="https://diamondpet.mx/wp-content/uploads/2024/12/four-young-puppies-standing-next-each-other-inside-box-101023.jpg" alt="Cachorros en adopción">
+                    </picture>
+                </div>
+
+            </div>
+
+            <div class="hero-recuadro">
+                <h2>ADOPCIÓN RESPONSABLE</h2>
+                <p>Unificamos refugios de todo el país para agilizar el proceso de adopción y frenar la sobrepoblación animal de forma eficiente y transparente.</p>
+                <a href="que-hacemos.html" class="btn-hero">CONOCER MÁS</a>
+            </div>
+
+            <button class="carrusel-nav prev" onclick="cambiarSlide(-1)">&#10094;</button>
+            <button class="carrusel-nav next" onclick="cambiarSlide(1)">&#10095;</button>
+        </section>
+
+        <section class="seccion-noticias">
+            <div class="noticias-grid">
+                <a href="noticia-1.html" style="text-decoration: none; flex: 1; display: flex;">
+                    <article class="noticia-card bg-1" style="width: 100%;">
+                        <div class="overlay-texto">
+                            <h3>AdoptARG lanza curso gratuito sobre tránsito responsable para voluntarios de todo el país</h3>
+                        </div>
+                    </article>
+                </a>
+            </div>
+            <a href="que-hacemos.html" class="btn-oscuro">MÁS NOTICIAS</a>
+        </section>
+
+        <section class="nuestro-trabajo">
+            <h2 class="titulo-seccion">NUESTRO TRABAJO</h2>
+            <div class="circulos-flex">
+                <div class="item-circulo">
+                    <img src="https://lealcan.com/wp-content/uploads/elementor/thumbs/adoptar-cachorro-perro-qedksdoubhbardwufc6d19yxrpq58t8f01iyjjbet0.jpg" alt="Perros">
+                    <span class="tag bg-celeste">PERROS</span>
+                </div>
+                <div class="item-circulo">
+                    <img src="https://purina.com.mx/sites/default/files/2025-05/razas-de-gatos.jpg" alt="Gatos">
+                    <span class="tag bg-verde">GATOS</span>
+                </div>
+                <div class="item-circulo">
+                    <img src="https://i.pinimg.com/736x/3f/c5/7d/3fc57d95d7526a4ee5d4953252111eea.jpg" alt="Refugios">
+                    <span class="tag bg-gris">REFUGIOS</span>
+                </div>
+                <div class="item-circulo">
+                    <img src="https://www.amaitlp.org/wp-content/uploads/2021/02/R3ba14fd74b0d1437c4cb025070c9d0e9.jpeg" alt="Veterinaria">
+                    <span class="tag bg-rojo">SALUD</span>
+                </div>
+                <div class="item-circulo">
+                    <img src="https://el60.com.ar/wp-content/uploads/2025/12/360-1.webp" alt="Tránsito">
+                    <span class="tag bg-azul">TRÁNSITO</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="proyectos">
+            <div class="proyectos-grid">
+                <div class="proyecto-card p-1">
+                    <div class="proyecto-overlay">
+                        <h4>Concientización</h4>
+                        <p>Más de 40.000 personas aprendieron sobre cuidado animal.</p>
+                    </div>
+                </div>
+                <div class="proyecto-card p-2">
+                    <div class="proyecto-overlay">
+                        <h4>Ciudades Amigables</h4>
+                        <p>Promovemos espacios pet-friendly en todo el territorio.</p>
+                    </div>
+                </div>
+                <div class="proyecto-card p-3">
+                    <div class="proyecto-overlay">
+                        <h4>Denuncias</h4>
+                        <p>Acompañamiento legal en casos de maltrato.</p>
+                    </div>
+                </div>
+                <div class="proyecto-card p-4">
+                    <div class="proyecto-overlay">
+                        <h4>Alianzas Corporativas</h4>
+                        <p>Trabajamos con empresas para donaciones masivas.</p>
+                    </div>
+                </div>
+                <div class="proyecto-card p-5">
+                    <div class="proyecto-overlay">
+                        <h4>Educación Escolar</h4>
+                        <p>Llevamos el respeto animal a las aulas.</p>
+                    </div>
+                </div>
+                <div class="proyecto-card p-6">
+                    <div class="proyecto-overlay">
+                        <h4>Castraciones</h4>
+                        <p>Campañas de esterilización gratuita y masiva.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="banner-frase">
+            <h2>UN PAÍS SIN ANIMALES EN LA CALLE</h2>
+        </section>
+
+        <section class="imagen-final">
+        </section>
+    </main>
+
+    <footer class="footer-oscuro">
+        <div class="footer-contenido">
+            
+            <div class="footer-columna info-marca">
+                <a href="index.html" class="logo-footer-link">
+                    <img src="Logo-Adoptarg.png" alt="Logo AdoptARG Blanco" class="logo-footer-img">
+                </a>
+                <p>Red Nacional de Adopción y Concientización Animal. Conectando refugios para salvar vidas de forma transparente.</p>
+            </div>
+
+            <div class="footer-columna">
+                <h3>Institucional</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+                    <li><a href="concientización.html">Sobre Nosotros</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-columna">
+                <h3>Participar</h3>
+                <ul>
+                    <li><a href="ayudar.html">Cómo Colaborar</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-columna">
+                <h3>Cátedra</h3>
+                <p class="texto-catedra">Diseño y Desarrollo Web</p>
+                <p class="texto-catedra">UADE - 2026</p>
+            </div>
+
+        </div>
+        
+        <div class="footer-derechos">
+            <p>&copy; 2026 AdoptARG. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

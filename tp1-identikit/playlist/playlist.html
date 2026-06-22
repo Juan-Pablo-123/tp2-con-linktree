@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playlist</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="../rust.logo.png">
+
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Michroma&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        
+        body{
+            background-color: gray;
+        }
+    
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .contenedor {
+            background-color: gray;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .aside {
+            background-color: white;
+            display: inline-block;
+            width: 25%;
+            vertical-align: top;
+            height: 80vh;
+        }
+
+        .main {
+            background-color: #023e7d;
+            display: inline-block;
+            width: 70%;
+            vertical-align: top;
+            height: 80vh;
+            padding-top: 70px;
+        }
+
+        .aside ul {
+            list-style: none;
+            margin: 0; 
+            padding: 0;
+            text-align: center;
+            width: 100%;
+        }
+
+        .aside li {
+            margin: 0;
+            padding: 0;
+            padding-top: 80px;
+        }
+
+        .aside li a {
+            text-decoration: none; 
+            font-family: "Michroma", sans-serif; 
+            color: #023e7d; 
+            font-size: 16px; 
+            display: inline-block;
+        }
+
+        .footer{
+            text-align: center;
+            background-color: #023d7d8f;
+            color: white;
+            padding: 10px;
+        }
+
+        .aside li a:hover {
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <ul class="nav">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../about.html">Acerca de mí</a></li>
+        <li><a href="../tabla.html">Tabla</a></li>
+        <li><a href="../lista.html">Lista</a></li>
+        <li><a href="playlist.html">Playlist</a></li>
+        <li><a href="../trivia/trivia.html">Trivia</a></li>
+    </ul>
+    
+    <div class="contenedor">
+
+        <div class="aside">
+            <ul>
+                <li> <a href="playlist1.html">Record 1</a></li>
+                <li> <a href="playlist2.html">Record 2</a></li>
+                <li> <a href="playlist3.html">Record 3</a></li>
+                <li> <a href="playlist4.html">Record 4</a></li>
+                <li> <a href="playlist5.html">Record 5</a></li>
+
+            </ul>
+        </div>
+
+        <div class="main">
+            <h1 style="color: white;">Records de Max en la F1</h1>
+
+            <img src="max.playlist.jpeg" alt="Max Verstappen playlist" width="600">
+
+            <!-- <iframe width="460" height="215" src="https://www.youtube.com/embed/Rm8Isn0jP6E?si=lJeTkzcyNFZ3QOFk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
+            
+            <p style="color: white; margin-top: 10px;"> La siguiente playlist tiene los 5 clips de cuando Max rompió 5 de los records mencionados en la tabla.</p>
+        </div>
+
+
+    </div>
+
+    <div class="footer">
+        <p> Hecho por Juan Pablo Martin <br>
+        2026 </p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="icon" type="image/png" sizes="32x32" href="rust.logo.png">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Michroma&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: gray;
+        }
+
+        .lista-max li {
+            list-style-position: inside;
+            list-style-type: none;
+            margin-left: 30px;
+            margin-top: 15px;
+            margin-right: 20px;
+            padding-bottom: 15px;
+            width: fit-content;
+            font-family: "Roboto", sans-serif;
+            font-weight: 750;
+        }
+        
+
+        ul.lista-max {
+            width: 100%;
+            background-color: #023e7d;
+            padding-top: 10px;
+            padding-bottom: 15px;
+        }
+
+        .lista-max .sublista {
+            margin-left: 20px;
+            
+            
+        }
+
+        .contenedor-principal {
+            width: fit-content;
+            margin: 10px auto;
+        }
+
+        .contenedor-principal h1 {
+            border: 5px white solid;
+            background-color: #023e7d;
+            font-family: "Michroma", sans-serif;
+            padding: 5px;
+            
+        }
+
+        .lista-max .derecha {
+            margin-left: auto;
+            margin-right: 30px;
+            border: 5px white double;
+            padding: 5px;
+            
+        }
+
+        .lista-max .izquierda{
+            border: 5px white double;
+            padding: 5px;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <ul class="nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Acerca de mí</a></li>
+        <li><a href="tabla.html">Tabla</a></li>
+        <li><a href="lista.html">Lista</a></li>
+        <li><a href="playlist/playlist.html">Playlist</a></li>
+        <li><a href="trivia/trivia.html">Trivia</a></li>
+    </ul>
+
+    <div class="contenedor-principal" style="color: white;">
+        <h1> Campeonatos Mundiales de Max a lo largo de su carrera </h1>
+        
+        <ul class="lista-max">
+            <li class="izquierda"> 2021
+                <ul> 
+                    <li class="sublista">Campeón con 200 puntos</li>
+                    <li class="sublista"> <img width="300px" src="https://img.redbull.com/images/c_crop,x_0,y_469,h_1600,w_4000/c_fill,w_2050,h_820/q_auto,f_jpg/redbullcom/2021/12/13/ve24i0bbfjtwwhclgbxa/max-verstappen-wereldkampioen-abu-dhabi" alt="Max-1"> </li>
+                </ul>
+            </li>
+            <li class="derecha"> 2022
+                <ul>
+                    <li class="sublista">Campeón con 250 puntos</li>
+                    <li class="sublista"> <img width="300px" src="https://media.gq.com.mx/photos/6342ee94298d454212558362/16:9/w_2560%2Cc_limit/GettyImages-1431912462%2520(1).jpg" alt="Max-2"> </li>
+                </ul>
+            </li>
+            <li class="izquierda"> 2023
+                <ul>
+                    <li class="sublista">Campeón con 280 puntos</li>
+                    <li class="sublista"> <img width="300px" src="https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/fom-website/2023/Miscellaneous/verstappen-title-win-2023-1.webp" alt="Max-3"> </li>
+                </ul>
+            </li>
+            <li class="derecha"> 2024
+                <ul> 
+                    <li class="sublista">Campeón con 300 puntos</li>
+                    <li class="sublista"> <img width="300px" src="https://img.redbull.com/images/c_crop,x_1007,y_0,h_2646,w_1985/c_fill,w_450,h_600/q_auto,f_auto/redbullcom/2024/11/24/nrqoxx9as35r5ry8ashm/max-verstapen-2024-f1-world-champion-four" alt="Max-4"> </li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+</body>
+</html>
